@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the Third Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Third Circuit, United States, which global-law reads at `united-states/ca3/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Third Circuit, United States, which global-law reads at `united-states/federal/ca3/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the Third Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 45,906 decisions from 1891-11-18 to the end of the source.
